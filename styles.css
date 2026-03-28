@@ -499,6 +499,26 @@ body {
     color: var(--text-secondary);
 }
 
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-separator {
+    color: var(--border-color);
+}
+
 /* Responsive Design */
 @media (max-width: 1024px) {
     .hero-container {
