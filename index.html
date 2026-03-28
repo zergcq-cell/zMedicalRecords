@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zMedicalRecords - Your Personal Medical Record Assistant</title>
+    <meta name="description" content="zMedicalRecords is an iOS app that helps you securely store and intelligently manage your medical records. Features OCR text recognition, automatic lab result extraction, and data backup/restore.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="12" y1="18" x2="12" y2="12"></line>
+                    <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+                <span>zMedicalRecords</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Your Personal Medical Record<br>Management Assistant</h1>
+                <p>Securely store and intelligently manage all your medical documents. Lab reports, prescriptions, medical images - everything at your fingertips.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="app-store-icon">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-.83 1.94-.83s.17 1.48-.69 2.43c-.78.89-2.05.8-2.05.8s-.13-1.53.8-2.4z"/>
+                        </svg>
+                        Download on the App Store
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview">
+                            <div class="preview-header">
+                                <div class="preview-dot"></div>
+                                <div class="preview-dot"></div>
+                                <div class="preview-dot"></div>
+                            </div>
+                            <div class="preview-content">
+                                <div class="preview-card"></div>
+                                <div class="preview-card"></div>
+                                <div class="preview-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Core Features</h2>
+            <p class="section-subtitle">Your partner in health management</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Document Scan & Upload</h3>
+                    <p>Supports PDF, JPG, PNG, HEIC formats. Easily import medical documents from your photo library or file manager.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Smart OCR Recognition</h3>
+                    <p>Powered by Apple Vision framework, supports Chinese-English mixed recognition, automatically extracts key data from lab reports.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Lab Result Extraction</h3>
+                    <p>Automatically identifies and structures lab indicators like blood glucose and blood count, with abnormal values highlighted.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3>Data Backup & Restore</h3>
+                    <p>One-click JSON export to Files app, supports AirDrop for cross-device transfer. Your data stays safe and never gets lost.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </div>
+                    <h3>Full-Text Search</h3>
+                    <p>Search by title, institution name, or OCR content to quickly locate the medical records you need.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Secure Storage</h3>
+                    <p>Local storage with 50MB per-file limit. All data stays on your device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Get started with managing your medical records in minutes</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Add a Record</h3>
+                        <p>Tap the "+" button in the bottom right corner, select photos from your library or import PDF documents from your file manager. Multiple images can be merged into a single record.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Automatic Recognition</h3>
+                        <p>The system automatically performs OCR text recognition, extracting title, date, institution, and other information. Lab reports are automatically parsed for all indicators.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>View & Manage</h3>
+                        <p>View document previews, extracted text, and lab results in the detail page. Edit categories and add doctor notes as needed.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Backup & Restore</h3>
+                        <p>Go to Settings → Export Backup to save a JSON file to Files app or send to another device via AirDrop.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Supported Record Types</h2>
+            <div class="categories-grid">
+                <div class="category-item">
+                    <span class="category-icon">🧪</span>
+                    <h4>Lab Reports</h4>
+                    <p>Blood tests, biochemistry panels, etc.</p>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">📝</span>
+                    <h4>Doctor Notes</h4>
+                    <p>Diagnosis records, medical advice</p>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">📷</span>
+                    <h4>Medical Images</h4>
+                    <p>X-rays, CT, MRI, Ultrasound</p>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">💊</span>
+                    <h4>Prescriptions</h4>
+                    <p>Medication lists, dosage instructions</p>
+                </div>
+                <div class="category-item">
+                    <span class="category-icon">⚠️</span>
+                    <h4>Pending Items</h4>
+                    <p>Follow-up reminders, items needing attention</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section class="tech-specs">
+        <div class="container">
+            <h2 class="section-title">Technical Specifications</h2>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <h4>System Requirements</h4>
+                    <p>iOS 18.0 or later</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Device Compatibility</h4>
+                    <p>iPhone, iPad, iPod touch</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Language Support</h4>
+                    <p>Simplified Chinese, Traditional Chinese, English</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Storage Method</h4>
+                    <p>SwiftData local database</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Supported Formats</h4>
+                    <p>PDF, JPG, JPEG, PNG, HEIC</p>
+                </div>
+                <div class="spec-item">
+                    <h4>File Size Limit</h4>
+                    <p>50MB per file maximum</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support">
+        <div class="container">
+            <h2 class="section-title">Support</h2>
+            <div class="support-content">
+                <div class="support-card">
+                    <h3>Frequently Asked Questions</h3>
+                    <ul class="faq-list">
+                        <li>
+                            <strong>Q: What file formats are supported?</strong>
+                            <p>A: Supports PDF, JPG, JPEG, PNG, and HEIC formats, with a maximum file size of 50MB.</p>
+                        </li>
+                        <li>
+                            <strong>Q: How accurate is the OCR recognition?</strong>
+                            <p>A: Uses Apple Vision framework with excellent accuracy for printed Chinese and English text. Handwritten text recognition is limited.</p>
+                        </li>
+                        <li>
+                            <strong>Q: Where is my data stored?</strong>
+                            <p>A: All data is stored locally in the device's Documents directory and is never uploaded to the cloud.</p>
+                        </li>
+                        <li>
+                            <strong>Q: How do I transfer data between devices?</strong>
+                            <p>A: Export a backup JSON file in Settings, then send it to your new device via AirDrop and import it.</p>
+                        </li>
+                        <li>
+                            <strong>Q: Can I recover deleted records?</strong>
+                            <p>A: Deletion is irreversible. Please back up your important data regularly.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="support-card">
+                    <h3>Contact Us</h3>
+                    <p>If you have any questions or suggestions, please contact us:</p>
+                    <div class="contact-info">
+                        <a href="mailto:zergcq@qq.com" class="contact-email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            zergcq@qq.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="12" y1="18" x2="12" y2="12"></line>
+                        <line x1="9" y1="15" x2="15" y2="15"></line>
+                    </svg>
+                    <span>zMedicalRecords</span>
+                </div>
+                <p class="footer-text">&copy; 2026 zMedicalRecords. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
